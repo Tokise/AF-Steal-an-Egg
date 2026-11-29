@@ -218,49 +218,36 @@ The ultimate, production-grade automation setup. Runs Roblox inside **LDPlayer 9
 ```
 
 ### Step-by-Step Setup
-1. **Launch LDPlayer 9 & Roblox:**
-   - Open LDPlayer 9 (or Roblox Windows client).
-   - Launch Roblox and enter **Steal an Egg**.
+1. **Download the Latest Release:**
+   - Go to the **[Releases](https://github.com/Tokise/AF-Steal-an-Egg/releases)** page and download **`Steal An Egg - Auto Fish.exe`**.
+2. **Launch Roblox:**
+   - Open the Roblox Windows PC Client (or LDPlayer 9) and join **Steal an Egg**.
    - Walk your character to the wooden bridge at the purple pond and hold your fishing rod.
-2. **Launch the Macro:**
-   - Double-click **[StealAnEgg_AutoFish.exe](file:///f:/Documents/Coding/Scipts/StealAnEgg_AutoFish.exe)** (or run `start.bat`).
-   - The top badge will show your active mode (`[ ⚡ ADB: emulator-5554 ]` or `[ 🖥️ MODE: DIRECT WINDOWS ]`).
-3. **Place Pins & Test 1 Cycle:**
+3. **Launch the Macro:**
+   - Double-click **`Steal An Egg - Auto Fish.exe`** (runs as a standard user — no admin elevation needed).
+   - The top badge will show your active mode (`[ 🖥️ MODE: DIRECT WINDOWS ]` or `[ ⚡ ADB: emulator-5554 ]`).
+4. **Place Pins & Test 1 Cycle:**
    - Click **`[ 📍 Show Target Pins ]`** (or **`[ 📍 Center Pins to Screen ]`**) to position your targets.
    - Click **`[ 🎯 TEST 1 CYCLE (F7) ]`**: Automatically hides pins and executes a single full cycle (cast hold -> bite watch -> rapid reeling) to verify your setup before starting continuous fishing.
-4. **Auto Re-Equip Rod Setup (Optional but Recommended):**
-   - Caught eggs fill your hotbar and eventually push your fishing rod into your backpack.
+5. **Auto Re-Equip Rod Setup (Optional but Recommended):**
+   - When caught eggs fill all 10 hotbar slots (`1`–`0`) and push your fishing rod into your backpack, the next cast times out with no bite and triggers Auto Re-Equip automatically.
    - Check **`[✔] Auto Re-Equip Rod (Slot 3)`**.
-   - Click **`[ 🎒 Re-Equip Pins ]`**: Opens your bag automatically and displays 4 draggable pins:
-     1. **`⚙️ GEAR TAB` (Blue)**: Place over the Gear/Bat icon on the bag's left sidebar.
-     2. **`🔍 BAG SEARCH` (Yellow)**: Place over the bag's `search` text box.
-     3. **`🎣 ROD IN BAG` (Orange)**: Place over the first rod in the bag search results.
-     4. **`🔢 ROD SLOT 3` (Purple)**: Place over Hotbar Slot 3 (automatically saves baseline slot color).
-   - Click **`[ 🧪 Test Re-Equip ]`** to watch the bot execute the bag opening, category switch, search, drag-and-drop, and re-equip sequence.
-5. **Start Auto-Fishing:**
+   - Click **`[ 🎒 Re-Equip Pins ]`** to display 5 draggable pins:
+     1. **`🎒 BAG ICON` (Cyan)**: Place over the Backpack icon on the top-left Roblox bar.
+     2. **`⚙️ GEAR TAB` (Blue)**: Place over the Gear/Bat icon on the bag's left sidebar.
+     3. **`🔍 BAG SEARCH` (Yellow)**: Place over the bag's `search` text box.
+     4. **`🎣 ROD IN BAG` (Orange)**: Place over the first rod in the bag search results.
+     5. **`🔢 ROD SLOT 3` (Purple)**: Place over Hotbar Slot 3.
+   - Click **`[ ⚡ Test Re-Equip ]`** to verify the full bag-open → gear tab → clipboard search `"rod"` → smooth drag to Slot 3 → close bag → equip sequence.
+6. **Start Auto-Fishing:**
    - Press **`F6`** (or click **`▶ START`**).
-   - Target pins auto-hide.
-   - The bot casts with exact 1.05s hold timing, waits for the bobber to settle (1.8s), and dynamically waits through the variable bite delay (3–10s+).
-   - The instant the green minigame bar appears, 16 turbo taps fire in <0.45s, securing the catch!
-   - If caught eggs push the rod out of Slot 3, the bot automatically re-equips it and continues fishing indefinitely!
+   - Target pins auto-hide, and the bot fishes continuously with zero added reeling delay!
 
 ---
 
-## 📁 Project File Structure
+## 📦 Distribution & Releases
 
-Following cleanup, this repository contains only the essential, clean files:
-
-```
-F:\Documents\Coding\Scipts\
-│
-├── StealAnEgg_AutoFish.exe     # Standalone compiled Windows binary (13.7 MB)
-├── gui_autofish.py             # Main GUI dashboard & ADB Monkey fishing engine source
-├── start.bat                   # 1-click launcher batch script (launches py or exe)
-├── Roblox_AutoFish_Sandbox.wsb # Windows Sandbox isolated configuration file
-├── config.json                 # Auto-saved user targeting & timing settings
-├── README.md                   # Comprehensive 4-version documentation & guide
-└── .gitignore                  # Git ignore rules for build artifacts & temp files
-```
+Pre-compiled standalone Windows binaries (**`Steal An Egg - Auto Fish.exe`**) are distributed exclusively via **[GitHub Releases](https://github.com/Tokise/AF-Steal-an-Egg/releases)**. Download the latest `.exe` from the Releases tab—no Python installation required.
 
 ---
 
