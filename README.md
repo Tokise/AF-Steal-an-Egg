@@ -2,7 +2,7 @@
   <img src="assets/logo.png" width="180" alt="Egg Steal Macro Scripts Logo" />
 </p>
 
-<h1 align="center">Egg Steal — Macro Scripts</h1>
+<h1 align="center">Egg Steal - Macro Script</h1>
 
 <p align="center">
   <a href="https://github.com/Tokise/AF-Steal-an-Egg/releases">
@@ -14,7 +14,7 @@
 
 ## 🎯 What the App Does
 
-**Egg Steal — Macro Scripts** (`Steal An Egg - Auto Fish.exe`) is an all-in-one desktop automation console built for **Roblox: Steal an Egg** on Windows 10/11. It automates both **AFK Pond Fishing** (casting, bite detection, rapid reeling, and automatic rod re-equipping when your inventory fills up) and **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking that persists across deaths and respawns) from a single unified dashboard.
+**Egg Steal - Macro Script** (`Egg Steal - Macro Script.exe`) is an all-in-one desktop automation console built for **Roblox: Steal an Egg** on Windows 10/11. It automates both **AFK Pond Fishing** (casting, bite detection, rapid reeling, and automatic rod re-equipping when your inventory fills up) and **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking that persists across deaths and respawns) from a single unified dashboard.
 
 ---
 
