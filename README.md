@@ -14,7 +14,7 @@
 
 ## 🎯 What the App Does
 
-**Egg Steal - Macro Script** is an all-in-one automation suite built for **Roblox: Steal an Egg**, available as both a **Windows desktop app** (`Egg Steal - Macro Script.exe`) and a **no-root Android app** (`Egg Steal - Macro Script.apk`). It automates **AFK Pond Fishing** (casting, dynamic Green Bar bite detection, turbo reeling, and automatic rod re-equipping when your hotbar fills up), **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking across deaths and respawns), and **Live Mining Ore Radar** (a pure screen-pixel, click-through tactical overlay highlighting every visible ore blob with boxes and tracer lines).
+**Egg Steal - Macro Script** is an all-in-one automation suite built for **Roblox: Steal an Egg**, available as both a **Windows desktop app** (`Egg Steal - Macro Script.exe`) and a **no-root Android app** (`Egg Steal - Macro Script.apk`). It automates **AFK Pond Fishing** (casting, dynamic Green Bar bite detection, turbo reeling, and automatic rod re-equipping when your hotbar fills up), **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking across deaths and respawns), and **Auto Mining with Live Ore Radar** (a click-through tactical ESP overlay that highlights visible ore blobs with boxes & tracer lines and automatically walks onto each locked blob to mine it).
 
 ---
 
@@ -23,7 +23,7 @@
 - **🎣 Auto Fishing Macro** — Holds casts with millisecond precision, detects the minigame Green Bar via dynamic 7-point pixel delta locking, and executes high-speed turbo-reeling taps automatically.
 - **🎒 Smart Bag Rod Re-Equip (Slot 3)** — Detects when a full hotbar unequips your fishing rod, opens the backpack, switches to the Gear tab, drags your rod back into Slot 3, closes the bag, equips Slot 3, and recasts immediately.
 - **⚔️ AFK Event Auto Weapon Switch** — Cycles through your selected weapon hotbar slots (`1`, `3–0`, automatically excluding Trap Slot `2`) and auto-attacks non-stop for AFK event farming, surviving deaths, respawns, and popups without stopping.
-- **⛏️ Mining Ore Radar Overlay (Live Visual ESP)** — Pure screen-pixel, click-through tactical overlay over **Roblox PC Client** or **LDPlayer 9** that highlights every visible ore blob with corner-bracket boxes, distance tags, and tracer lines (bright green `#1 NEAREST` crosshair + cyan markers for all other blobs) while sending zero keyboard or mouse input so you move freely.
+- **⛏️ Auto Mining (Live Ore Radar + Auto-Move)** — Click-through tactical ESP overlay over **Roblox PC Client** or **LDPlayer 9** that highlights every visible ore blob with corner-bracket boxes, distance tags, and tracer lines (bright green locked target + cyan markers for all other blobs) AND automatically steers your character onto each locked blob (`WASD` on PC / thumbstick on LDPlayer) with on-blob mining pause and wall-avoidance unstuck (or uncheck **`🤖 Auto-Move & Mine`** for Radar-Only view).
 - **📍 See-Through `[+]` Calibration Pins** — Transparent draggable crosshair reticles on both Windows and Android so every target saves the exact pixel directly beneath the crosshair center.
 - **🖥️ Windows PC Client, LDPlayer 9 ADB & 📱 Native Android APK** — Run natively on Windows PC, in the background on LDPlayer 9 via ADB, or directly on Android 8.0–15 phones/tablets with a floating overlay HUD and zero root required.
 - **⌨️ Global Hotkeys & Built-In Anti-AFK** — Quick desktop hotkeys (`F6`, `F7`, `F1`/`F2`, `F9`/`F10`, `F3`, `F8`), Android floating pill controls, and automatic Anti-AFK activity so Roblox never disconnects you for idling.
@@ -66,11 +66,11 @@
 3. Adjust **Switch (`F1`/`F2`)**, **Hits (`F9`/`F10`)**, and **Equip Delay** to match your weapon cooldowns.
 4. Press **`F6`** or click **`▶ START`**. The macro automatically focuses Roblox and keeps your cursor inside the safe 3D combat zone across deaths and respawns. Hover over the macro window anytime (or press **`F6`**) to pause cleanly.
 
-#### 5. Mining Ore Radar Overlay Setup (Windows PC & LDPlayer 9)
+#### 5. Auto Mining Setup (Live Ore Radar + Auto-Move — Windows PC & LDPlayer 9)
 1. Enter the Mining Cave in **Roblox: Steal an Egg** (supports both **Plain Windows Mode** and **LDPlayer 9 Mode**).
-2. Select **`⛏️ Auto Mining`** under **Macro Mode** and press **`F6`** (or click **`▶ START`**) to launch the live click-through **Ore Radar Overlay** directly over the game window.
-3. Every visible ore blob is highlighted with **tactical corner-bracket boxes** — **bright green** marks your nearest ore with a center crosshair and bold tracer line, while **cyan** marks all other blobs on screen (ignoring cyan floor cracks, lanterns, and UI).
-4. Toggle **`🎯 Tracer Lines`** or **`📏 Distance Tags`**, tune **`Refresh (F1/F2)`** (`ms`) for scan speed, or press **`F7`** (`TEST 1 SCAN`) for a quick 3-second preview. Zero keyboard or mouse input is injected, so you can walk freely onto each highlighted blob.
+2. Select **`⛏️ Auto Mining`** under **Macro Mode** and press **`F6`** (or click **`▶ START`**). The app automatically focuses Roblox, displays the live click-through **Ore Radar Overlay**, and steers your character straight onto the locked **bright green** target blob.
+3. When your character reaches the blob, movement pauses automatically so the game mines it, then chains straight to the next blob. If a wall/pillar blocks a spot, it sidesteps, hops, skips that spot briefly, and targets the next clear blob.
+4. Uncheck **`🤖 Auto-Move & Mine`** anytime for pure Radar-Only view, toggle **`🎯 Tracers`** or **`📏 Dist`**, tune **`Refresh (F1/F2)`** (`ms`), or press **`F7`** (`TEST 1 SCAN`) for a quick 3-second scan preview.
 
 #### 6. Windows Shortcut Hotkeys
 | Hotkey | Action |
