@@ -14,7 +14,7 @@
 
 ## 🎯 What the App Does
 
-**Egg Steal - Macro Script** is an all-in-one automation suite built for **Roblox: Steal an Egg**, available as both a **Windows desktop app** (`Egg Steal - Macro Script.exe`) and a **no-root Android app** (`Egg Steal - Macro Script.apk`). It automates **AFK Pond Fishing** (casting, dynamic Green Bar bite detection, turbo reeling, and automatic rod re-equipping when your hotbar fills up), **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking across deaths and respawns), and **Zero-Mouse Auto Mining** (real-time ore blob detection and automated navigation).
+**Egg Steal - Macro Script** is an all-in-one automation suite built for **Roblox: Steal an Egg**, available as both a **Windows desktop app** (`Egg Steal - Macro Script.exe`) and a **no-root Android app** (`Egg Steal - Macro Script.apk`). It automates **AFK Pond Fishing** (casting, dynamic Green Bar bite detection, turbo reeling, and automatic rod re-equipping when your hotbar fills up), **AFK Event Combat** (continuous multi-slot weapon switching and auto-attacking across deaths and respawns), and **Live Mining Ore Radar** (a pure screen-pixel, click-through tactical overlay highlighting every visible ore blob with boxes and tracer lines).
 
 ---
 
@@ -23,7 +23,7 @@
 - **🎣 Auto Fishing Macro** — Holds casts with millisecond precision, detects the minigame Green Bar via dynamic 7-point pixel delta locking, and executes high-speed turbo-reeling taps automatically.
 - **🎒 Smart Bag Rod Re-Equip (Slot 3)** — Detects when a full hotbar unequips your fishing rod, opens the backpack, switches to the Gear tab, drags your rod back into Slot 3, closes the bag, equips Slot 3, and recasts immediately.
 - **⚔️ AFK Event Auto Weapon Switch** — Cycles through your selected weapon hotbar slots (`1`, `3–0`, automatically excluding Trap Slot `2`) and auto-attacks non-stop for AFK event farming, surviving deaths, respawns, and popups without stopping.
-- **⛏️ Zero-Mouse Auto Mining Mode** — Real-time computer-vision detector locates white-outlined ore blobs (ignoring cyan ice cracks, lanterns, walls, and UI) and automatically steers your character onto each blob using `WASD` + Arrow keys on Windows PC or virtual thumbstick + camera swipes on LDPlayer 9, complete with stuck recovery and a click-through **`👁 Preview Blobs`** debug overlay.
+- **⛏️ Mining Ore Radar Overlay (Live Visual ESP)** — Pure screen-pixel, click-through tactical overlay over **Roblox PC Client** or **LDPlayer 9** that highlights every visible ore blob with corner-bracket boxes, distance tags, and tracer lines (bright green `#1 NEAREST` crosshair + cyan markers for all other blobs) while sending zero keyboard or mouse input so you move freely.
 - **📍 See-Through `[+]` Calibration Pins** — Transparent draggable crosshair reticles on both Windows and Android so every target saves the exact pixel directly beneath the crosshair center.
 - **🖥️ Windows PC Client, LDPlayer 9 ADB & 📱 Native Android APK** — Run natively on Windows PC, in the background on LDPlayer 9 via ADB, or directly on Android 8.0–15 phones/tablets with a floating overlay HUD and zero root required.
 - **⌨️ Global Hotkeys & Built-In Anti-AFK** — Quick desktop hotkeys (`F6`, `F7`, `F1`/`F2`, `F9`/`F10`, `F3`, `F8`), Android floating pill controls, and automatic Anti-AFK activity so Roblox never disconnects you for idling.
@@ -66,19 +66,19 @@
 3. Adjust **Switch (`F1`/`F2`)**, **Hits (`F9`/`F10`)**, and **Equip Delay** to match your weapon cooldowns.
 4. Press **`F6`** or click **`▶ START`**. The macro automatically focuses Roblox and keeps your cursor inside the safe 3D combat zone across deaths and respawns. Hover over the macro window anytime (or press **`F6`**) to pause cleanly.
 
-#### 5. Auto Mining Setup (Zero Mouse — Windows PC & LDPlayer 9)
-1. Enter the Mining Cave in **Roblox: Steal an Egg** and toggle the in-game **`Slow Mode`** switch **ON** (left side of screen) for pinpoint steering.
-2. Select **`⛏️ Auto Mining`** under **Macro Mode** and click **`[ 👁 Preview Blobs ]`** to verify live click-through boxes lock onto ore blobs while ignoring cyan floor cracks and UI.
-3. Press **`F7`** (`TEST 1 BLOB`) to verify walking onto 1 blob, then press **`F6`** (or click **`▶ START`**) to mine automatically.
-4. **Zero-Mouse Controls:** On **Windows PC Client**, it steers smoothly with `WASD` and pans the camera with `Left`/`Right Arrow` keys when scanning; on **LDPlayer 9 ADB**, it drives Roblox Mobile's bottom-left thumbstick and upper-right camera swipes. If blocked by a cave pillar longer than **Stuck Wait (`F9`/`F10`)**, it automatically sidesteps, hops (`Space`), and targets the next blob.
+#### 5. Mining Ore Radar Overlay Setup (Windows PC & LDPlayer 9)
+1. Enter the Mining Cave in **Roblox: Steal an Egg** (supports both **Plain Windows Mode** and **LDPlayer 9 Mode**).
+2. Select **`⛏️ Auto Mining`** under **Macro Mode** and press **`F6`** (or click **`▶ START`**) to launch the live click-through **Ore Radar Overlay** directly over the game window.
+3. Every visible ore blob is highlighted with **tactical corner-bracket boxes** — **bright green** marks your nearest ore with a center crosshair and bold tracer line, while **cyan** marks all other blobs on screen (ignoring cyan floor cracks, lanterns, and UI).
+4. Toggle **`🎯 Tracer Lines`** or **`📏 Distance Tags`**, tune **`Refresh (F1/F2)`** (`ms`) for scan speed, or press **`F7`** (`TEST 1 SCAN`) for a quick 3-second preview. Zero keyboard or mouse input is injected, so you can walk freely onto each highlighted blob.
 
 #### 6. Windows Shortcut Hotkeys
 | Hotkey | Action |
 |---|---|
-| **`F6`** | Start / Pause active macro |
-| **`F7`** | Test 1 Fishing Cycle, 1 Weapon Rotation, or 1 Ore Blob |
-| **`F1` / `F2`** | Adjust Cast Hold (Fishing), Switch Delay (Weapon), or Steer Zone (Mining) |
-| **`F9` / `F10`** | Adjust Popup Wait (Fishing), Hits/Slot (Weapon), or Stuck Wait (Mining) |
+| **`F6`** | Start / Pause active macro (or toggle Live Ore Radar in Mining Mode) |
+| **`F7`** | Test 1 Fishing Cycle, 1 Weapon Rotation, or a 3s Ore Radar Test Scan |
+| **`F1` / `F2`** | Adjust Cast Hold (Fishing), Switch Delay (Weapon), or Radar Refresh ms (Mining) |
+| **`F9` / `F10`** | Adjust Popup Wait (Fishing) or Hits/Slot (Weapon) |
 | **`F3`** | Lock Green Bar pin to current mouse cursor (Fishing Mode) |
 | **`F8`** | Exit application cleanly |
 
